@@ -1,0 +1,5 @@
+azure-functions
+azure-storage-file-datalake
+sunsynk-api-client
+requests
+asyncio

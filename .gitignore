@@ -1,0 +1,8 @@
+**/.env
+**/local.settings.json
+**/local.settings.secrets.json
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd            
+**/.python_packages/**
